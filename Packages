@@ -77,7 +77,7 @@ Maintainer: CyPwn
 Depends: coreutils-bin, coreutils, mobilesubstrate, preferenceloader
 Section: 插件
 Priority: optional
-Filename: ./ai.paisseon.cydown_7.1.6_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/ai.paisseon.cydown_7.1.6_iphoneos-arm.deb
 Size: 2708820
 MD5sum: 9902bcff19cdc0a3f83a247268df9534
 SHA1: b3fa65eeef6d0b5331b014ed0ede166b6d456757
@@ -195,7 +195,7 @@ Architecture: iphoneos-arm
 Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
 Section: 打包工具
 Priority: optional
-Filename: ./apt7-lib_0.7.25.3-14_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/apt7-lib_0.7.25.3-14_iphoneos-arm.deb
 Size: 1851098
 MD5sum: cd38f771e16392718734de76a55ef031
 SHA1: 21aa0bd900966cf57eadc5431cf227dbee0edc71
@@ -9897,7 +9897,7 @@ Maintainer: local repo
 Depends: firmware (>= 4.0)
 Section: 插件
 Priority: optional
-Filename: ./com.ivintagelover.locktime26_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.ivintagelover.locktime26_1.0_iphoneos-arm.deb
 Size: 6844278
 MD5sum: 0470342bfc33c75170d4af7ad82edcbf
 SHA1: f5840be117a81d4a69b6c7f2a05f0073ceb02dd2
@@ -9914,7 +9914,7 @@ Maintainer: local repo
 Depends: firmware (>= 4.0)
 Section: 插件
 Priority: optional
-Filename: ./com.ivintagelover.locktimex_1.2_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.ivintagelover.locktimex_1.2_iphoneos-arm.deb
 Size: 5622200
 MD5sum: e0d666176afa07004778f7b24198a987
 SHA1: 938de098ab99d3588fe776e3f5d1566b55991fcc
@@ -9931,7 +9931,7 @@ Maintainer: local repo
 Depends: firmware (>= 12.0), mobilesubstrate | ellekit, preferenceloader
 Section: 插件
 Priority: optional
-Filename: ./com.ivintagelover.retica_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.ivintagelover.retica_1.0_iphoneos-arm.deb
 Size: 8430244
 MD5sum: 5c53efa899044be15b490a3f0fd60658
 SHA1: f862e2f03168e756f7107e0261d2747155eeb0cc
@@ -9948,7 +9948,7 @@ Maintainer: local repo
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Section: 插件
 Priority: optional
-Filename: ./com.ivintagelover.reticarl_1.0_iphoneos-arm64.deb
+Filename: https://appstor678.github.io/ack3/com.ivintagelover.reticarl_1.0_iphoneos-arm64.deb
 Size: 8430474
 MD5sum: e85eed4e9a29ca40019c5e04fc2a32da
 SHA1: 1eb9f411d9bfdd25346bcdb3d5924d95f4409142
@@ -21681,7 +21681,7 @@ Maintainer: nfzerox, Requis
 Depends: mobilesubstrate
 Section: 插件
 Priority: optional
-Filename: ./com.skyglow.tlsfix_1.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.skyglow.tlsfix_1.1_iphoneos-arm.deb
 Size: 3311252
 MD5sum: ba9af608830dd02cfc01bf92c95b873c
 SHA1: 574fb87a899fba9d85f5928961baed13a7991315
@@ -27954,7 +27954,7 @@ Maintainer: Spark & Dennis D. Bednarz <info@sparkdev.me>
 Depends: mobilesubstrate, preferenceloader
 Section: 插件
 Priority: optional
-Filename: ./com.spark.snowboard_1.4.20_Beta4_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.spark.snowboard_1.4.20_Beta4_iphoneos-arm.deb
 Size: 1591776
 MD5sum: b75be9c7bf4881610cdfef45b3ad3d4e
 SHA1: c73ea8b19411e0d635e9c892e259bba55b253325
@@ -37345,7 +37345,7 @@ Architecture: iphoneos-arm
 Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
 Section: 安全
 Priority: optional
-Filename: ./libssl0.9.8_0.9.8zh-1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/libssl0.9.8_0.9.8zh-1_iphoneos-arm.deb
 Size: 1900576
 MD5sum: a9e7464a9d1fe653b9c2d926298be784
 SHA1: 194be1ff07db3011c4d2b3106cda3d822d27548a
@@ -37375,7 +37375,7 @@ Maintainer: Sam Bingner <maintainer@sbdhi.com>
 Depends: ca-certificates
 Section: 安全
 Priority: optional
-Filename: ./libssl1.1.1_1.1.1n-1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/libssl1.1.1_1.1.1n-1_iphoneos-arm.deb
 Size: 3424634
 MD5sum: 920df8b7df5818dcbe03b3053006fbb2
 SHA1: 00a2624338ea014bd105dad4f4605bae1595afef
@@ -38123,7 +38123,7 @@ Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
 Depends: com.saurik.substrate.safemode
 Section: 系统
 Priority: optional
-Filename: ./mobilesubstrate_0.9.7111_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/mobilesubstrate_0.9.7111_iphoneos-arm.deb
 Size: 2289228
 MD5sum: 9780cbd6a9abb775d7b3d8d73673610b
 SHA1: 254151426851cebd9a742a01d91846a28715469c
@@ -38204,7 +38204,7 @@ Maintainer: Mr.lun <2122048@qq.com>
 Depends: firmware (>= 6.0)
 Section: iOSIPA软件网系列
 Priority: optional
-Filename: ./net.iosipa.app_2.0.7_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/net.iosipa.app_2.0.7_iphoneos-arm.deb
 Size: 6263398
 MD5sum: 54e96070f7d5ca50ca22fd82a7b792cf
 SHA1: 4c033dae8369660280612368718c20de90c5212c
@@ -38960,7 +38960,7 @@ Maintainer: Hayden Seay <me@diatr.us>
 Depends: firmware (>= 12.0), firmware (>= 12.2) | org.swift.libswift (>= 5.0), coreutils (>= 8.31-1), dpkg (>= 1.19.7-2), apt (>= 1.8.2), libzstd1
 Section: 打包工具
 Priority: optional
-Filename: ./org.coolstar.sileo_2.2.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/org.coolstar.sileo_2.2.1_iphoneos-arm.deb
 Size: 2198572
 MD5sum: 233bf16cf4ac47351c946c29cfa78230
 SHA1: 379b9b2d806e79638be6db315172a3a57c4cb016
@@ -38976,7 +38976,7 @@ Maintainer: Amy While <me@anamy.gay>
 Depends: firmware (>= 11.0), firmware (>= 12.2) | org.swift.libswift (>= 5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
 Section: 打包工具
 Priority: optional
-Filename: ./org.coolstar.sileo_2.5.1_iphoneos-arm64.deb
+Filename: https://appstor678.github.io/ack2/org.coolstar.sileo_2.5.1_iphoneos-arm64.deb
 Size: 2909972
 MD5sum: 1a63e7c8df30e616f11977a1fcb13797
 SHA1: c2ea7d3cd4f11a9a0f74c115d19df07c3e62f13f
@@ -40236,7 +40236,7 @@ Maintainer: HASHBANG Productions <support@hbang.ws>
 Depends: firmware (>= 10.0), firmware (>= 12.2) | org.swift.libswift, ws.hbang.common (>= 1.16), bash, coreutils, ncurses, system-cmds, gettext-localizations | com.linusyang.localeutf8
 Section: 终端支持
 Priority: optional
-Filename: ./ws.hbang.newterm2_2.5_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/ws.hbang.newterm2_2.5_iphoneos-arm.deb
 Size: 2017880
 MD5sum: edfc0edf0e2080c1f7e3f762c19fb23e
 SHA1: b7137d41b2f51d3a9d6047405ba2f54485694f58
@@ -40898,7 +40898,7 @@ Maintainer: Zebra Team <team@getzbra.com>
 Depends: dpkg, uikittools, firmware (>= 9.0)
 Section: 打包工具
 Priority: optional
-Filename: ./xyz.willy.zebra_1.1.37_iphoneos-arm64.deb
+Filename: https://appstor678.github.io/ack2/xyz.willy.zebra_1.1.37_iphoneos-arm64.deb
 Size: 4139726
 MD5sum: 6430ae074cf0aefea7d13ea3adb4b9f7
 SHA1: 6ae8fbf159d1a6b4554c11e1aa754862a51899f8
@@ -41225,7 +41225,7 @@ Author: Mr.lun <2122048@qq.com>
 Depends: firmware (>= 15.0)
 Section: iOSIPA软件网系列
 Priority: optional
-Filename: ./net.iosipa.app_2.0.7-rootless_iphoneos-arm64.deb
+Filename: https://appstor678.github.io/ack2/net.iosipa.app_2.0.7-rootless_iphoneos-arm64.deb
 Size: 5543028
 MD5sum: ba195cb516093aa8b018668a465aa303
 SHA1: 2313cb5ac6c08e5b8f9f87a7e32d96a0c615c879
@@ -41380,7 +41380,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.springy
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.glitchy_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.glitchy_1.0_iphoneos-arm.deb
 Size: 3355670
 MD5sum: b4b68dc1331f3367e3596054d518719d
 SHA1: 1f32176e771c3cb30324a00958a988050be629c2
@@ -41831,7 +41831,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 9.0), mobilesubstrate, preferenceloader
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.columba9_0.4-1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.columba9_0.4-1_iphoneos-arm.deb
 Size: 2082388
 MD5sum: 4912691ec405dbfe68c11118eca0a554
 SHA1: a05da3d1a13a2fbfa5449e4c4682b2eed545e3ad
@@ -42493,7 +42493,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.theme.lotus_1.2_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.theme.lotus_1.2_iphoneos-arm.deb
 Size: 7565926
 MD5sum: 3fd101232019223e35cb731e12334d4d
 SHA1: 4e0d84614d0d7e1e72435e56e98202cc72812379
@@ -42583,7 +42583,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 10.0), mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.2), applist, org.thebigboss.libcolorpicker
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.eclipse4_4.0.2_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.eclipse4_4.0.2_iphoneos-arm.deb
 Size: 2757802
 MD5sum: 79f0407efb42bea4aa50b3c11598c198
 SHA1: 195df2e563064e4b5d852ad4a9e650e611ab2969
@@ -42651,7 +42651,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 7.0), mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.2), curl
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.classicswitcher_3.0.5-1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.classicswitcher_3.0.5-1_iphoneos-arm.deb
 Size: 2498070
 MD5sum: a36ff40641e8f1187ee88b0ddfa240ce
 SHA1: 1f7f995364d806a5d3c749fa741ca211fec28c1d
@@ -42904,7 +42904,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 9),unzip,mobilesubstrate
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.bytafont3_3.1.5_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.bytafont3_3.1.5_iphoneos-arm.deb
 Size: 2029554
 MD5sum: 28d56424d13b1a21cf50b0669a358860
 SHA1: 97fae1421709c3419ede6a113d7864a7b1ae8437
@@ -42920,7 +42920,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 7.0), mobilesubstrate, com.rpetrich.rocketbootstrap
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.IAPCrazy_1.6.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.IAPCrazy_1.6.0_iphoneos-arm.deb
 Size: 9733698
 MD5sum: b431c4835c4fdc40552de71858e00571
 SHA1: 6b000691cc076bbfa6ec380083d6797bf8b9e6c0
@@ -43631,7 +43631,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.themes.etherealforios10_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.themes.etherealforios10_1.0_iphoneos-arm.deb
 Size: 2651100
 MD5sum: bbd32637c4a49d9b30e1e9a8a8892edb
 SHA1: 85454c87944ae6a8f9dcce694ab62929719ee65d
@@ -43648,7 +43648,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.acenios10_1.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.acenios10_1.1_iphoneos-arm.deb
 Size: 5845146
 MD5sum: fc1675ea0dc4f8aad07c0ff438fd64e8
 SHA1: 6175466aad61111707daf719efaa2c5196f8daaf
@@ -43704,7 +43704,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.theme.acex_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.theme.acex_1.0_iphoneos-arm.deb
 Size: 3845316
 MD5sum: 2461a69ef16ae07ab50f4f216ea5cd6f
 SHA1: c755c7766eea9e05d0c10b3109a589cd59182fc7
@@ -43721,7 +43721,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 7.0), mobilesubstrate (>= 0.9.5000), preferenceloader
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.phasemoon_0.1.2_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.phasemoon_0.1.2_iphoneos-arm.deb
 Size: 2170046
 MD5sum: 64778e3fe03b00ed7a2f35f6c2295a58
 SHA1: beffd6fc093243772e84de4cc92fca0d0aa012bd
@@ -43754,7 +43754,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.themes.nflix_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.themes.nflix_1.0_iphoneos-arm.deb
 Size: 11000886
 MD5sum: 510d0684a6cb612d31cfef45cfe79061
 SHA1: a832b2a64a58f3b002fd95e51d905c5fe4dad053
@@ -43844,7 +43844,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.themes.astral_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.themes.astral_1.0_iphoneos-arm.deb
 Size: 4967212
 MD5sum: 55a3bf84dd314f7d0957692ed012d8e8
 SHA1: 04c1302fe5e16cbe67f19b91f5f88a2f9aec8262
@@ -43989,7 +43989,7 @@ Maintainer: BigBoss <bigboss@thebigboss.org>
 Depends: firmware (>= 5.0), mobilesubstrate
 Section: 雷锋源(有根) · 开发
 X-Original-Section: Development
-Filename: ./com.unlimapps.uasharedtools_2.1r-64_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.unlimapps.uasharedtools_2.1r-64_iphoneos-arm.deb
 Size: 10584484
 MD5sum: 35709ddf3d9c01aaccbedaa4789c5a8f
 SHA1: 746f4f2d2632044d260c6251a36f704b66d5be3f
@@ -44176,7 +44176,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 10.0), mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.2)
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.classicfolders2_2.0.3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.classicfolders2_2.0.3_iphoneos-arm.deb
 Size: 2423356
 MD5sum: e512361012a7e3b9725524059b626518
 SHA1: 6e8fbbf162ad44fb2703c71b6021741c08072bd0
@@ -44444,7 +44444,7 @@ Depends: mobilesubstrate (>= 0.9.5101), firmware (>= 8.0)
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
 Priority: optional
-Filename: ./com.abcydia.carplay_1.0-20_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.carplay_1.0-20_iphoneos-arm.deb
 Size: 4066372
 MD5sum: 5258a7395a4b5bf28a98143a081fe693
 SHA1: db6eeb672c50f3308e6fe6bdbf5d9a620d2713b9
@@ -45117,7 +45117,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.theme.enkelios10_1.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.theme.enkelios10_1.1_iphoneos-arm.deb
 Size: 3241416
 MD5sum: b9e8747bfdc1690277d8c9fdc41c538b
 SHA1: 4f5e170e0b6ad41cae28508d3b74471c191c721e
@@ -45538,7 +45538,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.theme.candytheme_1.4-1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.theme.candytheme_1.4-1_iphoneos-arm.deb
 Size: 3873392
 MD5sum: 470467c7075466e2684700aba808130d
 SHA1: 81e5132e26497989a4644742e4e43b61646d3fda
@@ -45920,7 +45920,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.ext3nder_0.9.44_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.ext3nder_0.9.44_iphoneos-arm.deb
 Size: 2574830
 MD5sum: c483f81c6b61c4e273ad390e9864920c
 SHA1: a49846b683422c9f48aac1fc243d7d2ee7ceb1bf
@@ -46444,7 +46444,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 6.0), mobilesubstrate (>= 0.9.5000), preferenceloader, iokittools
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.batterylife_1.8.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.batterylife_1.8.0_iphoneos-arm.deb
 Size: 2619062
 MD5sum: 8c6dfcb5401a0f18a9f00f670b7e15e1
 SHA1: 3906e9cbdafc471acbdcc9b1e1fc40d5cb477c34
@@ -46945,7 +46945,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware(>= 5.1), mobilesubstrate (>= 0.9.5000), firmware (<< 7.0) | com.rpetrich.rocketbootstrap (>= 1.0)
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.flex2_2.0.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.flex2_2.0.1_iphoneos-arm.deb
 Size: 1562320
 MD5sum: d13839db022c64f3e5df8a90c9c4f12b
 SHA1: 0df66410615663afd78de49c5f4d36cd00cbaee3
@@ -47078,7 +47078,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 7.0)
 Section: 雷锋源(有根) · 开发
 X-Original-Section: Development
-Filename: ./com.modmyi.libswift4_4.0.3-3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.modmyi.libswift4_4.0.3-3_iphoneos-arm.deb
 Size: 5862246
 MD5sum: 7ca24b0d23fad8fe67a3b074ee3d104a
 SHA1: 55f91af4240afcdc4fc3090ab57df841e8757cfb
@@ -47350,7 +47350,7 @@ Depends: firmware (>= 7.0)
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
 Priority: optional
-Filename: ./com.abcydia.appdatamanager_1.3.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.appdatamanager_1.3.0_iphoneos-arm.deb
 Size: 2154258
 MD5sum: 7ef533e1cc3a6c194563953f20815bde
 SHA1: 0e0871e771a967803d6af2bc42bbeb2557100b97
@@ -47405,7 +47405,7 @@ Depends: firmware (>= 7.0), mobilesubstrate (>= 0.9.5000), com.rpetrich.rocketbo
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
 Priority: optional
-Filename: ./com.abcydia.anemone_2.1.8-1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.anemone_2.1.8-1_iphoneos-arm.deb
 Size: 1871888
 MD5sum: 845ee9f4d34103fbd4c1d9bd81a44183
 SHA1: 2d828c3fc071c3529409329096bf81328df16031
@@ -47467,7 +47467,7 @@ Depends: mobilesubstrate (>= 0.9.5101), firmware (>= 11.0)
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
 Priority: optional
-Filename: ./com.abcydia.carplay.ios11_2.0-12_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.carplay.ios11_2.0-12_iphoneos-arm.deb
 Size: 3555494
 MD5sum: 56e309625cef878899df06e350586967
 SHA1: e8f00997baefb67cc9ab7ac8865116320b543a90
@@ -47567,7 +47567,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.offwhite_1.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.offwhite_1.1_iphoneos-arm.deb
 Size: 8203130
 MD5sum: 1edcf0abb0f1ab1d655c9974cc577ef7
 SHA1: 33f0add2ce62b8d59dd92d77dd605cbfb594ff0e
@@ -47586,7 +47586,7 @@ Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
 Priority: optional
-Filename: ./com.abcydia.theme.classicios6_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.theme.classicios6_1.0_iphoneos-arm.deb
 Size: 6314306
 MD5sum: 3dc578a675a79152bbc63b6e4b4ceb1a
 SHA1: 7fca7599905f40e2be1501fc917c58eed7d029ee
@@ -47700,7 +47700,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate, preferenceloader, com.rpetrich.rocketbootstrap
 Section: 雷锋源(有根) · 系统
 X-Original-Section: System
-Filename: ./com.abcydia.audiorecorder_1.6-93_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.audiorecorder_1.6-93_iphoneos-arm.deb
 Size: 3863158
 MD5sum: ce81d5aef471e72805fa53be71f8e6f1
 SHA1: 1ad820d0a987cf082d1350525096e04edb95cb29
@@ -48060,7 +48060,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: preferenceloader, net.angelxwind.karenprefs (>= 1.3)
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.airspeaker_1.4.3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.airspeaker_1.4.3_iphoneos-arm.deb
 Size: 3141900
 MD5sum: 8b8e40ae1beceed6563beab0a309756b
 SHA1: 9ff128c5c236dab1e3a3e54993ec44abdaac128d
@@ -48247,7 +48247,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.theme.lotusdark_1.0.7_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.theme.lotusdark_1.0.7_iphoneos-arm.deb
 Size: 9650498
 MD5sum: f3b5f6249613066e2e2ede77ea652c90
 SHA1: 9f3756f3acdc15987123cc235802311182082fff
@@ -48303,7 +48303,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 6.0), mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.2)
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.appellancy_1.1-21_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.appellancy_1.1-21_iphoneos-arm.deb
 Size: 2357552
 MD5sum: 5c95d20012a6932d84ed1e1dad51ff36
 SHA1: 2d722bdb4178059adcb42649d5b6b0f53d9b50f4
@@ -48433,7 +48433,7 @@ Depends: firmware (>= 5.0), mobilesubstrate, org.thebigboss.libcolorpicker, appl
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
 Priority: optional
-Filename: ./com.abcydia.notchification_1.2.3-3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.notchification_1.2.3-3_iphoneos-arm.deb
 Size: 2327024
 MD5sum: adda3d53a3524b4b2daaba2bb7061441
 SHA1: 1a1679575cd87da5a19c911ea30195e45b3badbd
@@ -48746,7 +48746,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.theme.berry_1.3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.theme.berry_1.3_iphoneos-arm.deb
 Size: 5375828
 MD5sum: a956e3228fb5ad810934315cbe214ead
 SHA1: 58fca7fbb803ecb898cfd1fba2292c220d6fe624
@@ -49044,7 +49044,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.theme.sential_1.2_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.theme.sential_1.2_iphoneos-arm.deb
 Size: 1905222
 MD5sum: e4844ac8715999dd07e4bd809ea09561
 SHA1: 9d8bacd1fe5e105d4a70e108cd954287695ace8a
@@ -49082,7 +49082,7 @@ Depends: firmware (>= 9.0), com.abcydia.anemone | com.abcydia.anemone3 | com.abc
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
 Priority: optional
-Filename: ./com.abcydia.theme.slicey_1.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.theme.slicey_1.1_iphoneos-arm.deb
 Size: 7790882
 MD5sum: 32e839acf2312e0b0194deb60a2a6713
 SHA1: 25950fdc875ee12963e1b131385d4600bf043041
@@ -49430,7 +49430,7 @@ Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.creaturecodi
 Pre-Depends: com.abcydia.libsparkapplist
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.homegesture_2.1.3-1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.homegesture_2.1.3-1_iphoneos-arm.deb
 Size: 2309370
 MD5sum: 136789ebd7dde3d6cf34f4cc47980288
 SHA1: 2c6811e3f1d140c17c8b39d326ff75c5b12d5c3e
@@ -49699,7 +49699,7 @@ Depends: firmware (>= 7.0)
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
 Priority: standard
-Filename: ./com.abcydia.statusbarex_1.0-3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.statusbarex_1.0-3_iphoneos-arm.deb
 Size: 5808698
 MD5sum: 0181d5652c11bdbe028dcdf6e0d309ee
 SHA1: 1ac6d0203c403fc79eac4342f2535eaaf9834f98
@@ -49892,7 +49892,7 @@ Pre-Depends: debianutils, dpkg (>= 1.14.25-8), firmware (>=11.0)
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
 Priority: optional
-Filename: ./cydia-dark_1.9.2_chimera_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/cydia-dark_1.9.2_chimera_iphoneos-arm.deb
 Size: 2501198
 MD5sum: e5ee888eec9e3cf70410ae37060f5b22
 SHA1: 714df7c9ae24ff89ced912497cc203d6e4dfaf8c
@@ -50187,7 +50187,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate, ws.hbang.common
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.repowerXI_0.0.4_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.repowerXI_0.0.4_iphoneos-arm.deb
 Size: 5816378
 MD5sum: ce0bf86d4729c0d1642f11bc69a47f7a
 SHA1: c02dbd4ef685d4be51f6bb03fb3a8beddd21ab3b
@@ -50378,7 +50378,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 4.0), findutils, shell-cmds, apt | apt7
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.icleanerpro_7.7.5_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.icleanerpro_7.7.5_iphoneos-arm.deb
 Size: 5385494
 MD5sum: 1197019ea04dd5dfc5ec879cb3432b96
 SHA1: 27a898a6a20db2524865eca228d10a7db77f391c
@@ -50513,7 +50513,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 10.0), mobilesubstrate, applist, com.rpetrich.rocketbootstrap (>> 1.0.6) | mobilesubstrate (>= 99.0), preferenceloader, ws.hbang.common
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.carbridge_1.0.9_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.carbridge_1.0.9_iphoneos-arm.deb
 Size: 3408980
 MD5sum: a9c2611eae4ec7115fe5ffb27697141a
 SHA1: 71e2315499ff1e8c57e0d27c22aef6676920e215
@@ -50533,7 +50533,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 8.0), mobilesubstrate (>= 0.9.5000)
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.Extender_0.9.52_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.Extender_0.9.52_iphoneos-arm.deb
 Size: 1836520
 MD5sum: 1ae8ab3084d94ec167aa78fab736d7b0
 SHA1: 102de75ad0e66fcc391243de27cffdb6fe0f2677
@@ -50720,7 +50720,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate, preferenceloader, com.rpetrich.rocketbootstrap, com.ouraigua.jodebox
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.dleasy_2.7.4_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.dleasy_2.7.4_iphoneos-arm.deb
 Size: 1674622
 MD5sum: 469440f1212cfbdc295328c32534f3c3
 SHA1: a712aa4683c146a9071f224dab5b358d559f8b8e
@@ -51005,7 +51005,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 10.0), firmware (>= 12.2) | org.swift.libswift, ws.hbang.common (>= 1.13), bash, coreutils, ncurses, system-cmds, com.linusyang.localeutf8
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.newterm2_2.3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.newterm2_2.3_iphoneos-arm.deb
 Size: 2129108
 MD5sum: 7fd12eb78a0e16d637781f5681825eb6
 SHA1: b8876ace50929f624a9c16ae5120cf88c42a8cf3
@@ -51106,7 +51106,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate, preferenceloader, com.chpwn.iconsupport
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.boxy3_3.6.2_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.boxy3_3.6.2_iphoneos-arm.deb
 Size: 2632936
 MD5sum: d4d7acf167df82d7398cc0df89e5c10e
 SHA1: 0c40334966ed8f9509740d554ef83dc8ec7678bb
@@ -51143,7 +51143,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0), com.creaturesurvive.libcscolorpicker
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.cosmos13_1.0.1-1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.cosmos13_1.0.1-1_iphoneos-arm.deb
 Size: 2151706
 MD5sum: ad988cb324d6a7ec4843d5aa3acfbd91
 SHA1: 2d631162073c555884ab2ec56346a2ba97283fd0
@@ -51199,7 +51199,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate, preferenceloader
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.boxy4_4.0.3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.boxy4_4.0.3_iphoneos-arm.deb
 Size: 2685156
 MD5sum: 698c0f9173f57c8c4d0d0078dfc4667c
 SHA1: 56fcaffec8f53518cbee0ac5a28f5ab41198e615
@@ -51238,7 +51238,7 @@ Maintainer: WZteam <abcydia.com@gmail.com>
 Depends: firmware (>= 7.0)
 Section: 雷锋源(有根) · 字体
 X-Original-Section: Fonts
-Filename: ./com.haoerloveyou.fonts_1.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.haoerloveyou.fonts_1.1_iphoneos-arm.deb
 Size: 8486114
 MD5sum: 189ff397617da12fbd5a667cd980d9ed
 SHA1: e335d14ba794be46b8a2e517b21b9b96406d8654
@@ -51274,7 +51274,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate, preferenceloader, net.limneos.simpleactivationactions, firmware(>=12.0)
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.audiorecorderxs_3.2-27_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.audiorecorderxs_3.2-27_iphoneos-arm.deb
 Size: 2623684
 MD5sum: 87f6af43beb5264f0477ab9f22be6511
 SHA1: d378e2a13899f7445b0c8432d5e86d3d293f4b7d
@@ -51595,7 +51595,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.snowboard | com.abcydia.anemone3 | com.abcydia.anemone |  com.spark.snowboard | com.anemonetheming.anemone3 | com.anemonetheming.anemone
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.theme.flux_1.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.theme.flux_1.1_iphoneos-arm.deb
 Size: 6128588
 MD5sum: 978df78d2cf34da2ad496e01134b0c62
 SHA1: aa6e8ec696f5a78b62780ab69e32c378faddee73
@@ -51687,7 +51687,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.veloxreloaded_1.0.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.veloxreloaded_1.0.1_iphoneos-arm.deb
 Size: 1796238
 MD5sum: 12f857c58a75a091883997b6b261972d
 SHA1: 81b4747dd1d82675f2adba023d17aaed4a2d4da8
@@ -52160,7 +52160,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: zip, unzip, gzip, unrar, p7zip
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.filzajailed_3.7.7-2_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.filzajailed_3.7.7-2_iphoneos-arm.deb
 Size: 10558570
 MD5sum: b31314957071eda0053a4fb67d2363ee
 SHA1: 609d575b797888ddabab3b146cff6a94f3573edc
@@ -52374,7 +52374,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 12.2), com.rileytestut.altdaemon
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.altstore_1.4.5_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.altstore_1.4.5_iphoneos-arm.deb
 Size: 3267414
 MD5sum: 6c105ba75b6390e0c09cec6b28fa1168
 SHA1: f97cdde3e6de8bf248a6155584cfd6c4230ac5e3
@@ -52455,7 +52455,7 @@ Depends: firmware (>= 11.0), mobilesubstrate
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
 Priority: optional
-Filename: ./com.abcydia.appstoreplusplus_0.9.15_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.appstoreplusplus_0.9.15_iphoneos-arm.deb
 Size: 1690728
 MD5sum: 88b913731089471a4be8b0bfee77fcd7
 SHA1: 7a56fe331a8aa9b304bdc71e055e1b47c972a74f
@@ -52494,7 +52494,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate, preferenceloader, net.limneos.simpleactivationactions, firmware(>=12.0)
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.audiorecorderxs_3.7-42_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.audiorecorderxs_3.7-42_iphoneos-arm.deb
 Size: 2957676
 MD5sum: b9e6fbe9a31d1e9dc461b44941fcd466
 SHA1: 2c9a9e934c7579b6791755651c6c1cef9e4f5288
@@ -52514,7 +52514,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 4.0), findutils, apt | apt7
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.icleanerpro_7.9.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.icleanerpro_7.9.1_iphoneos-arm.deb
 Size: 4787254
 MD5sum: f05ea583f2e2ef72be21ec6956562d68
 SHA1: 052959951460198def53de381625717b23deb710
@@ -52730,7 +52730,7 @@ Depends: mobilesubstrate
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
 Priority: standard
-Filename: ./phoneitipda-5.1_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/phoneitipda-5.1_1.0_iphoneos-arm.deb
 Size: 2092446
 MD5sum: b421656a61f1ae41aa88e2b5219c722e
 SHA1: 0f98d620aba9cf5e3926fc0da680f8b1dd9c9820
@@ -52767,7 +52767,7 @@ Depends: com.haoerloveyou.2toxml
 Pre-Depends: firmware (>= 8.0), firmware (<= 8.4)
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.haoerloveyou.resolutionof6_1.2_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.haoerloveyou.resolutionof6_1.2_iphoneos-arm.deb
 Size: 7945214
 MD5sum: 2c7dae76baef84370c3a6d895eae506a
 SHA1: b70f4bdc556cd5f105008aebd0a6327ee7cdbc1c
@@ -52932,7 +52932,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>=8.0)
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.haoerloveyou.oldblackbars_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.haoerloveyou.oldblackbars_1.0_iphoneos-arm.deb
 Size: 3341524
 MD5sum: 8358468607b5758096134444bf46927c
 SHA1: 1c53ad5061bf01ad678e3c770cc596900a3171e5
@@ -53093,7 +53093,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: file-cmds, zip, unzip, p7zip, gzip, bzip2, unrar, diskdev-cmds
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.haoerloveyou.ifile_2.2.0-1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.haoerloveyou.ifile_2.2.0-1_iphoneos-arm.deb
 Size: 7440860
 MD5sum: 93fdb6c0a86c3bc6fdfbdf277378f830
 SHA1: 283212301c99366728dc0d8d0e8864783deb99a4
@@ -53619,7 +53619,7 @@ Architecture: iphoneos-arm
 Depends: firmware (>= 6.0), mobilesubstrate, applist, org.hacx.hacxdaemon
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.callrecorder_2.07-3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.callrecorder_2.07-3_iphoneos-arm.deb
 Size: 7060270
 MD5sum: 55681aab83b850ead92e3de2e79566e3
 SHA1: 2d02e745c2172dda6185fdafb5355395f671aaeb
@@ -54277,7 +54277,7 @@ Depends: firmware (>= 8.0), mobilesubstrate, preferenceloader
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
 Priority: extra
-Filename: ./com.abcydia.paragon_2.3.0-2_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.paragon_2.3.0-2_iphoneos-arm.deb
 Size: 1815988
 MD5sum: 8d00a993b8e7f41622311df46c44f789
 SHA1: 31111c3081ce87f0ee37e6f465f714e88097043c
@@ -54813,7 +54813,7 @@ Pre-Depends: com.abcydia.bytafont3, firmware (>= 9.0)
 Section: 雷锋源(有根) · 字体
 X-Original-Section: Fonts
 Priority: standard
-Filename: ./com.abcydia.fontqy_1.0.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.fontqy_1.0.0_iphoneos-arm.deb
 Size: 6171312
 MD5sum: c7df01e9e1e5e671e3416931e56d891d
 SHA1: 9961bc0e988a17faf221863e43cf7e9e02ab7432
@@ -54928,7 +54928,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 7),applist,unzip
 Section: 雷锋源(有根) · 工具
 X-Original-Section: Utilities
-Filename: ./com.abcydia.bytafont2_2.6.4_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.bytafont2_2.6.4_iphoneos-arm.deb
 Size: 1694508
 MD5sum: 412fa1293d54f86ad0b9c9c5b81b62ee
 SHA1: d0b4f876fc2b1cd1b22ee5e18458acd2a887a4f1
@@ -55335,7 +55335,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.miui7_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.miui7_1.0_iphoneos-arm.deb
 Size: 5485716
 MD5sum: bd4523c1ebf86729fb4a5c1c7979109b
 SHA1: cd6ad97248dcd3cbde0efd3b29a2c04f4bbe9f31
@@ -55369,7 +55369,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.softy_1.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.softy_1.1_iphoneos-arm.deb
 Size: 2970738
 MD5sum: 31559c0f1e32f187a80b20ed9523f161
 SHA1: a5552859f78bfa34915e67a48a57dd1a9df11d24
@@ -55420,7 +55420,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.beach_1.3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.beach_1.3_iphoneos-arm.deb
 Size: 4982058
 MD5sum: 24d4fa58ca154e80f5dc239af72ac70f
 SHA1: 2ae10692c7c713244860ef258858d2c13932913c
@@ -55454,7 +55454,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.evolve_1.3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.evolve_1.3_iphoneos-arm.deb
 Size: 2017908
 MD5sum: 12c2a03a0f150c6c2a40c6c8530cd0ee
 SHA1: f2dd186a015dda51e60d013d207ac975a5e3a1a0
@@ -55471,7 +55471,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.deamon9_1.0-6_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.deamon9_1.0-6_iphoneos-arm.deb
 Size: 2100804
 MD5sum: b0fc081250813fc9f41c33c732169dbb
 SHA1: 112a4a4ad9714653ee34cf0a19170db75accc34d
@@ -55529,7 +55529,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.softforios9_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.softforios9_1.0_iphoneos-arm.deb
 Size: 6546854
 MD5sum: 861b74c2162fb930cd934ac5a5b0e6c3
 SHA1: 37fd9782e67f8ff53f4da5e7a304cbc161d7bcff
@@ -55546,7 +55546,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.newos2_1.2_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.newos2_1.2_iphoneos-arm.deb
 Size: 3948278
 MD5sum: 085763c072c38696023dbc5f1e7b5ba6
 SHA1: 65f2886ea6bbc577859288ab026bb691d8ae98c5
@@ -55563,7 +55563,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.veloma_2.0.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.veloma_2.0.1_iphoneos-arm.deb
 Size: 1888930
 MD5sum: fb2f5bf3cf1820e97e986c7b64bed64a
 SHA1: bca39e1707c368ee7fd60b26dce7502ff2d8d7a6
@@ -55614,7 +55614,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.larisforios9_1.5_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.larisforios9_1.5_iphoneos-arm.deb
 Size: 3140744
 MD5sum: b404a0ed6636733d2b48b781a507a2e7
 SHA1: 32d4ad60fc3a815bb086c6ed33d1ce2cb77f5a79
@@ -55631,7 +55631,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.kep1er_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.kep1er_1.0_iphoneos-arm.deb
 Size: 10310806
 MD5sum: 6ab32e1a47d0b84f0fd669e4872b315e
 SHA1: 3b25af9a0c3ec1ccc288c40b8bfb5350d5a7d4a8
@@ -56102,7 +56102,7 @@ Depends: firmware (>= 7.0), mobilesubstrate, preferenceloader
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
 Priority: standard
-Filename: ./com.abcydia.alkaline_1.3.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.alkaline_1.3.0_iphoneos-arm.deb
 Size: 9161062
 MD5sum: 50ca7c267bde5a57d6aaef5f3b3ddca0
 SHA1: 5c9bdefb5070ff341275bd3c67ec12dfe76e62a5
@@ -56293,7 +56293,7 @@ Depends: com.abcydia.lockhtml4,firmware (>= 8.0), mobilesubstrate, preferenceloa
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
 Priority: standard
-Filename: ./com.abcydia.nok_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.nok_1.0_iphoneos-arm.deb
 Size: 4006510
 MD5sum: 15720fde282151227587a9f32bdde250
 SHA1: c6703c792ff471f6aa3ddc9968e77fb12d95d372
@@ -56330,7 +56330,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.andora_1.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.andora_1.0_iphoneos-arm.deb
 Size: 6396618
 MD5sum: 69558089d4e9417b57b3b3d355c7d5b4
 SHA1: 9a1c9f36ed16167c0d6067e24d536c837bc3b11e
@@ -56364,7 +56364,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.sl8_1.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.sl8_1.1_iphoneos-arm.deb
 Size: 6877806
 MD5sum: 89825a597a6ba5c47773bf5bff88b68a
 SHA1: b9647dc9fb1e17fe00c8eafaa2eaabfe6c5de665
@@ -56714,7 +56714,7 @@ Maintainer: BigBoss <bigboss@thebigboss.org>
 Depends: firmware (>= 7.0), mobilesubstrate, com.ouraigua.jodebox (>= 3.0.0)
 Section: 雷锋源(有根) · 开发
 X-Original-Section: Development
-Filename: ./com.ouraigua.jodownloader_1.0.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.ouraigua.jodownloader_1.0.0_iphoneos-arm.deb
 Size: 10334518
 MD5sum: b423cc446b15143170c75ff273908639
 SHA1: f4295e238586e12df538d8feb8e75e0b402ee18a
@@ -56813,7 +56813,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate, preferenceloader (>= 2.0.3-2), firmware (>= 3.2)
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.androidlockxt_3.6_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.androidlockxt_3.6_iphoneos-arm.deb
 Size: 3035194
 MD5sum: 8099818dd6c899c31ed6a8efb014ec01
 SHA1: 3c4010a2dce12e29afa9eb27f1a41521d2c21272
@@ -56830,7 +56830,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 6.0), mobilesubstrate, applist, org.hacx.hacxdaemon
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.callrecorder_2.10-3_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.callrecorder_2.10-3_iphoneos-arm.deb
 Size: 10591310
 MD5sum: dcf5055c994d72524ca28754dd508628
 SHA1: 8b18cd26012b0db1e5f4de3cd94885569564c17f
@@ -56865,7 +56865,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 9.0)
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.statusbar1_1.0.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.statusbar1_1.0.0_iphoneos-arm.deb
 Size: 3438158
 MD5sum: 7912f20b0d79e9325c79259437400e15
 SHA1: 281314a77c5c21487729b826d9ac4e8cfaf8176c
@@ -57095,7 +57095,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 7.0), com.rpetrich.rocketbootstrap (>= 1.0), firmware (<< 9.5)
 Section: 雷锋源(有根) · 插件
 X-Original-Section: Tweaks
-Filename: ./com.abcydia.sogouhaomatong_2.7.5.45460_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.sogouhaomatong_2.7.5.45460_iphoneos-arm.deb
 Size: 3313376
 MD5sum: d96c260a2abe2b165c24e9556e87a46b
 SHA1: 46ae3fa042af746172b5fb4bfc5980abe6058890
@@ -57190,7 +57190,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 8.0), mobilesubstrate, preferenceloader
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.pokegols_1.0-1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.pokegols_1.0-1_iphoneos-arm.deb
 Size: 1563938
 MD5sum: 119004e4f91cd84d7f5d137ca457343a
 SHA1: 2e5e3c1b0d741dfd62d3f7ae79a48ba42af7aa4d
@@ -58355,7 +58355,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 7.0), com.abcydia.anemone | com.abcydia.anemone3 | com.abcydia.anemone | com.anemonetheming.anemone | com.anemonetheming.anemone3 | com.spark.snowboard | com.abcydia.snowboard
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.themes.macos_1.0.0_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack3/com.abcydia.themes.macos_1.0.0_iphoneos-arm.deb
 Size: 10607756
 MD5sum: 9c3b531ea00ae3d978cd3bba262f6c51
 SHA1: e4d0fea4c0c3464d7d3cc0834d8d365f7d91c752
@@ -58426,7 +58426,7 @@ Maintainer: WZteam <admin@abcydia.com>
 Depends: firmware (>= 7.0), com.abcydia.anemone
 Section: 雷锋源(有根) · 主题
 X-Original-Section: Themes
-Filename: ./com.abcydia.themes.statusbar_1.0.1_iphoneos-arm.deb
+Filename: https://appstor678.github.io/ack2/com.abcydia.themes.statusbar_1.0.1_iphoneos-arm.deb
 Size: 3622522
 MD5sum: 1d837ec7c554224c957ae9e16175d12e
 SHA1: 2d47a107ca585f24a585ae90191873247373eb17
